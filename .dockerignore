@@ -3,3 +3,4 @@
 !src/
 !src/*.py
 !Dockerfile.train
+!Dockerfile.api
