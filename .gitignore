@@ -221,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Local MLflow tracking database and run artifacts
+.mlflow/
