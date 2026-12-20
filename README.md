@@ -144,3 +144,17 @@ pytest
 GitHub Actions runs `pytest` on every push and pull request. The workflow uses
 Python 3.12 and `requirements-dev.txt`; it does not need Docker, S3 credentials,
 MLflow server or a full model-training run.
+
+## Streamlit-анализ предсказаний
+
+Установите зависимости интерфейса и запустите его локально:
+
+```bash
+python -m pip install -r requirements-streamlit.txt
+streamlit run app.py
+```
+
+Загрузите CSV базовой и новой выборок. В каждом файле нужна числовая колонка
+`prediction`; метки и доступ к API не требуются. Приложение показывает число
+валидных предсказаний, описательные статистики, наложенные гистограммы и
+ящики с усами для сравнения распределений.
