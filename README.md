@@ -138,3 +138,9 @@ pytest
 
 Тесты используют небольшие искусственные данные и mock S3; реальные ключи,
 полное обучение, Docker и работающий API-сервис не нужны.
+
+## Continuous integration
+
+GitHub Actions runs `pytest` on every push and pull request. The workflow uses
+Python 3.12 and `requirements-dev.txt`; it does not need Docker, S3 credentials,
+MLflow server or a full model-training run.
