@@ -147,11 +147,10 @@ MLflow server or a full model-training run.
 
 ## Streamlit-анализ предсказаний
 
-Установите инструменты разработки, если ещё не сделали этого, и запустите
-локальный интерфейс:
+Установите зависимости интерфейса и запустите его локально:
 
 ```bash
-python -m pip install -r requirements-dev.txt
+python -m pip install -r requirements-streamlit.txt
 streamlit run app.py
 ```
 
